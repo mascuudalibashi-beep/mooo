@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somali Tech Solution</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+        }
+
+        header{
+            background-color: aqua;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav{
+            background-color: aqua;
+            padding: 10px;
+        }
+
+        nav ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav ul li{
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover{
+            color: yellow;
+        }
+
+        form{
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        fieldset{
+            border: 2px solid #1565c0;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        legend{
+            font-size: 22px;
+            font-weight: bold;
+            color:skyblue;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input,
+        select{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .radio-group{
+            margin-bottom: 15px;
+        }
+
+        .radio-group input{
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .btn{
+            background-color: #1565c0;
+            color: white;
+            border: none;
+            cursor: pointer;
+            width: 120px;
+        }
+
+        .btn:hover{
+            background-color: #0d47a1;
+        }
+
+        footer{
+            text-align: center;
+            background-color: #263238;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Registration Page</h2>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="photo.html">Photo</a></li>
+        <li><a href="form.html">Registration</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<form>
+    <fieldset>
+        <legend>Isdiiwaan Gelinta Macaamiisha</legend>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password">
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your number">
+
+        <h3>Choose Your Gender</h3>
+
+        <div class="radio-group">
+            <input type="radio" name="gender" id="male">
+            <label for="male" style="display:inline;">Male</label>
+
+            <input type="radio" name="gender" id="female">
+            <label for="female" style="display:inline;">Female</label>
+        </div>
+
+        <h3>Dooro Magaalada Aad Joogto</h3>
+
+        <select>
+            <option>Mogadishu</option>
+            <option>Hargeysa</option>
+            <option>Garowe</option>
+            <option>Kismaayo</option>
+        </select>
+
+        <label>Dooro Xiliga Aad Dhalatay</label>
+        <input type="date">
+
+        <input type="submit" value="Submit" class="btn">
+        <input type="reset" value="Clear" class="btn">
+    </fieldset>
+</form>
+
+<footer>
+    <h3>Xaquuqda Website-ka waxaa leh &copy; STS 2020</h3>
+</footer>
+
+</body>
+</html>
